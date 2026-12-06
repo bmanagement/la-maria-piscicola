@@ -1,0 +1,1 @@
+{apiKey:"AIzaSyAyq2wKCYvbSanlzaCMoBz1QoQ8BNdCMYw",authDomain:"la-maria-piscicola.firebaseapp.com",databaseURL:"https://la-maria-piscicola-default-rtdb.firebaseio.com",projectId:"la-maria-piscicola",storageBucket:"la-maria-piscicola.firebasestorage.app",messagingSenderId:"162973979195",appId:"1:162973979195:web:31c8e42c60d114cd66421e"}
