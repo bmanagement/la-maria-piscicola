@@ -1,0 +1,12 @@
+{
+  "rules": {
+    "appdata": {
+      ".read": "auth != null && auth.token.email_verified == true && (auth.token.email == 'nfonsecae@gmail.com' || auth.token.email == 'nicolas.fonseca@bmgco.co')",
+      ".write": false
+    },
+    "v2": {
+      ".read": "auth != null && auth.token.email_verified == true && (auth.token.email == 'nfonsecae@gmail.com' || auth.token.email == 'nicolas.fonseca@bmgco.co' || auth.token.email == 'bedoyamariaalejandra4@gmail.com')",
+      ".write": "auth != null && auth.token.email_verified == true && (auth.token.email == 'nfonsecae@gmail.com' || auth.token.email == 'nicolas.fonseca@bmgco.co')"
+    }
+  }
+}
